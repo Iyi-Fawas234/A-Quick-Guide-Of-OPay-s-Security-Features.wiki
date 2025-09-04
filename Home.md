@@ -1,14 +1,10 @@
-Concept
-Summary
-In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page.
+# What is OPay?
+OPay is a fintech application that provides financial services including peer-to-peer transfer, utility bill payments, airtime and data purchases, and other financial services such as savings and cash withdrawal through agents.  
+# What are OPay Security Features all About?
+OPay security features are the measures the platform uses to protect users' accounts, personal information, and transactions. These security features include the transaction pin, OPay night guard, location guard, and large transaction shield. 
 
-Detailed Overview
-In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details.
-
-Example
-In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept.
-
-Task
+This guide covers the steps that are used in resetting the transaction pin and also activating other security features.
+# Task
 Summary
 In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page.
 
