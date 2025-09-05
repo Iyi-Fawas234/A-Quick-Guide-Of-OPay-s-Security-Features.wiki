@@ -7,11 +7,12 @@ This guide covers the steps that are used in resetting the transaction pin and a
 # Resetting OPay Transaction Pin
 The OPay transaction PIN is a security feature on OPay that requires users to enter a 4-6-digit code before completing transactions. This feature prevents unauthorized transactions and ensures only the account owner can approve transactions.
 # Prerequisites
-In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page.
-
-Steps
-In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform.
-
+Follow these steps to reset your OPay transaction pin:
+1. Navigate to the me page 
+2. Click on settings, then payment settings
+3. Click Change Payment PIN, then input your current PIN. Opay will proceed to verify its you by sending an otp to the registered number on your account, opay will thn verify your facial features.
+1.   
+ 
 Result
 In this section provide information on the expected result, once the user performs the steps of the task.
 
