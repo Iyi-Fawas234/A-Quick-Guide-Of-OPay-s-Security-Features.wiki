@@ -13,8 +13,7 @@ The OPay transaction PIN is a security feature on OPay that requires users to en
 Follow these steps to reset your OPay transaction pin:
 1. Navigate to the me page 
 2. Click on settings, then payment settings
-3. Click Change Payment PIN, then input your current PIN. Opay will proceed to verify your identity by sending an OTP to the registered number on your account. Opay will then verify your facial features.
-4. Input your new PIN 
+3. Click Change Payment PIN. Opay will proceed to verify your identity and facial features.
 
 # Activating The Transfer Protection Features
 The transfer protection features include the OPay night guard feature, large transaction shield, and location guard.
@@ -25,7 +24,7 @@ The transfer protection features include the OPay night guard feature, large tra
 Follow these steps to activate the transfer protection features:
 1. Navigate to the me page on your OPay app
 2. Click on the security center button
-3. Click on activate all to activate the three features or click on any of the features you wish to activate. 
+3. Click on activate all or select any feature to activate. 
 4. Turn on the features, OPay will then proceed to verify your facial features. 
 
  
